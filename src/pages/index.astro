@@ -1,0 +1,193 @@
+---
+// トップページ
+// 「〇〇」や 000 の部分は仮の内容です。実際の情報に差し替えてください。
+const siteName = 'まつらベース整骨院';
+const catchCopy = 'からだを、根本から整える。';
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{siteName}｜富山県高岡市の整骨院</title>
+    <meta name="description" content={`${siteName}は富山県高岡市の整骨院です。肩こり・腰痛・スポーツ障害などお気軽にご相談ください。`} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="logo">{siteName}</p>
+      <nav aria-label="メイン">
+        <a href="#menu">施術メニュー</a>
+        <a href="#hours">受付時間</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact" class="nav-cta">ご予約</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <h1 class="tate">{catchCopy}</h1>
+          <div class="hero-text">
+            <p class="eyebrow">富山県高岡市の整骨院</p>
+            <p class="lead">
+              つらい痛みの原因に向き合い、一人ひとりに合わせた施術で
+              日常の動きやすさを取り戻すお手伝いをします。
+              肩こり・腰痛・スポーツによるけがなど、お気軽にご相談ください。
+            </p>
+            <a class="btn" href="#contact">ご予約・お問い合わせ</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <h2><span class="kanji-mark">施</span>施術メニュー</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>保険施術</h3>
+            <p>急なけが（捻挫・打撲・挫傷など）に対する施術です。健康保険が適用される場合があります。まずはご相談ください。</p>
+          </article>
+          <article class="card">
+            <h3>整体・手技療法</h3>
+            <p>肩こり・腰痛など慢性的なお悩みに、姿勢や生活習慣もふまえて全身のバランスを整えます。</p>
+          </article>
+          <article class="card">
+            <h3>スポーツケア</h3>
+            <p>競技中のけがの施術から、再発予防・パフォーマンス向上のためのケアまでサポートします。</p>
+          </article>
+        </div>
+        <p class="note">※料金の詳細は準備中です。お電話にてお問い合わせください。</p>
+      </section>
+
+      <section id="hours" class="section alt">
+        <h2><span class="kanji-mark">時</span>受付時間</h2>
+        <div class="hours-wrap">
+          <table>
+            <caption class="sr-only">受付時間表</caption>
+            <thead>
+              <tr><th scope="col">受付時間</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日祝</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">9:00 – 12:00</th><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>休</td></tr>
+              <tr><th scope="row">15:00 – 19:00</th><td>○</td><td>○</td><td>○</td><td>休</td><td>○</td><td>休</td><td>休</td></tr>
+            </tbody>
+          </table>
+          <p class="note">※上記は仮の時間です。正式な受付時間に差し替えてください。</p>
+        </div>
+      </section>
+
+      <section id="access" class="section">
+        <h2><span class="kanji-mark">所</span>アクセス</h2>
+        <dl class="access">
+          <div><dt>住所</dt><dd>〒000-0000 富山県高岡市〇〇町0-0（仮）</dd></div>
+          <div><dt>駐車場</dt><dd>あり（台数は準備中）</dd></div>
+          <div><dt>最寄り</dt><dd>〇〇駅から徒歩〇分（仮）</dd></div>
+        </dl>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2><span class="kanji-mark">予</span>ご予約・お問い合わせ</h2>
+        <p class="tel"><a href="tel:0000000000">000-000-0000</a></p>
+        <p class="note">お電話にてご予約を承ります。（電話番号は仮です）</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 {siteName}</p>
+    </footer>
+
+    <style>
+      :root {
+        --paper: #fafaf8;
+        --ink: #22303f;
+        --indigo: #1f3a5f;
+        --green: #2e8b6f;
+        --line: #d9d9d3;
+        --serif: 'Shippori Mincho', serif;
+        --sans: 'Zen Kaku Gothic New', sans-serif;
+      }
+      * { box-sizing: border-box; margin: 0; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        font-family: var(--sans);
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.9;
+      }
+      a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+      .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+      .site-header {
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+        padding: 1rem 5vw; border-bottom: 1px solid var(--line);
+        position: sticky; top: 0; background: rgba(250,250,248,.92); backdrop-filter: blur(6px); z-index: 10;
+        flex-wrap: wrap;
+      }
+      .logo { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; letter-spacing: .08em; color: var(--indigo); }
+      nav { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; }
+      nav a { color: var(--ink); text-decoration: none; font-size: .92rem; }
+      nav a:hover { color: var(--green); }
+      .nav-cta { background: var(--indigo); color: #fff; padding: .4rem 1rem; border-radius: 999px; }
+      .nav-cta:hover { color: #fff; background: var(--green); }
+
+      .hero { padding: clamp(3rem, 8vw, 6rem) 5vw; border-bottom: 1px solid var(--line); }
+      .hero-inner { display: flex; gap: clamp(2rem, 6vw, 5rem); max-width: 960px; margin: 0 auto; align-items: stretch; }
+      .tate {
+        writing-mode: vertical-rl; font-family: var(--serif); font-weight: 600;
+        font-size: clamp(1.9rem, 5vw, 3rem); letter-spacing: .28em; color: var(--indigo);
+        border-right: 3px solid var(--green); padding-right: 1.2rem; min-height: 12em;
+      }
+      .hero-text { display: flex; flex-direction: column; justify-content: center; gap: 1.2rem; }
+      .eyebrow { color: var(--green); font-weight: 700; letter-spacing: .2em; font-size: .85rem; }
+      .lead { max-width: 34em; }
+      .btn {
+        align-self: flex-start; background: var(--indigo); color: #fff; text-decoration: none;
+        padding: .8rem 2rem; border-radius: 999px; font-weight: 700; letter-spacing: .05em;
+      }
+      .btn:hover { background: var(--green); }
+
+      .section { padding: clamp(3rem, 7vw, 5rem) 5vw; max-width: 960px; margin: 0 auto; }
+      .section.alt { max-width: none; background: #f1f2ee; }
+      .section.alt > * { max-width: 960px; margin-left: auto; margin-right: auto; }
+      h2 {
+        font-family: var(--serif); color: var(--indigo); font-size: clamp(1.4rem, 3vw, 1.8rem);
+        letter-spacing: .12em; margin-bottom: 1.8rem; display: flex; align-items: center; gap: .8rem;
+      }
+      .kanji-mark {
+        font-size: .8em; color: #fff; background: var(--green); border-radius: 6px;
+        width: 1.8em; height: 1.8em; display: inline-flex; align-items: center; justify-content: center; flex: none;
+      }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1.4rem; }
+      .card h3 { font-family: var(--serif); color: var(--indigo); margin-bottom: .6rem; letter-spacing: .06em; }
+      .card p { font-size: .93rem; }
+      .note { font-size: .85rem; color: #5a6672; margin-top: 1.2rem; }
+
+      .hours-wrap { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; background: #fff; min-width: 560px; }
+      th, td { border: 1px solid var(--line); padding: .7rem .5rem; text-align: center; font-size: .92rem; }
+      thead th { background: var(--indigo); color: #fff; font-weight: 500; }
+      tbody th { background: #f6f6f2; font-weight: 500; white-space: nowrap; }
+
+      .access { display: grid; gap: .8rem; }
+      .access div { display: flex; gap: 1rem; border-bottom: 1px dashed var(--line); padding-bottom: .8rem; flex-wrap: wrap; }
+      .access dt { font-weight: 700; color: var(--indigo); min-width: 5em; }
+
+      .contact { text-align: center; }
+      .contact h2 { justify-content: center; }
+      .tel a { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.6rem); color: var(--indigo); text-decoration: none; letter-spacing: .06em; }
+      .tel a:hover { color: var(--green); }
+
+      .site-footer { border-top: 1px solid var(--line); text-align: center; padding: 1.5rem 5vw; font-size: .85rem; color: #5a6672; }
+
+      @media (max-width: 640px) {
+        .hero-inner { flex-direction: row; }
+        .tate { min-height: 9em; font-size: 1.6rem; }
+      }
+    </style>
+  </body>
+</html>
